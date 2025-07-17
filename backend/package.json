@@ -34,7 +34,7 @@
 		"jsonwebtoken": "^9.0.2",
 		"langchain": "^0.3.14",
 		"memory-cache": "^0.2.0",
-		"multer": "^1.4.5-lts.1",
+		"multer": "^2.0.2",
 		"openai": "^4.80.1",
 		"pg": "^8.13.1",
 		"reflect-metadata": "^0.1.14",
