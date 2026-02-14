@@ -30,7 +30,7 @@
 		"bcrypt": "^5.1.1",
 		"concurrently": "^9.1.2",
 		"dotenv": "^16.4.7",
-		"express": "^4.21.2",
+		"express": "^4.22.1",
 		"jsonwebtoken": "^9.0.2",
 		"langchain": "^0.3.14",
 		"memory-cache": "^0.2.0",
